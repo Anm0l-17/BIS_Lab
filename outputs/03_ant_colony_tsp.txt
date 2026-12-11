@@ -1,0 +1,2 @@
+ACO best tour: [7, 1, 5, 4, 3, 6, 2, 0], length = 38.410
+Brute-force optimum length = 38.410

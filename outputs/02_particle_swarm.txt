@@ -1,0 +1,1 @@
+RESULT after 50 iterations: gbest=(0.000284, -0.000147) f=1.022e-07

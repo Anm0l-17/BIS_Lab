@@ -1,0 +1,5 @@
+gen 1: new best 11100 x=28 f=784
+gen 2: new best 11110 x=30 f=900
+gen 4: new best 11111 x=31 f=961
+stopped at gen 14: no gain for 10 generations
+RESULT: best=11111 x=31 f=961
